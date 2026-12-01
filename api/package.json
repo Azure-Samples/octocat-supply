@@ -30,17 +30,17 @@
 		"swagger-ui-express": "^5.0.1"
 	},
 	"devDependencies": {
-		"@eslint/js": "^9.37.0",
+		"@eslint/js": "^10.0.1",
 		"@types/express": "^5.0.3",
-		"@types/node": "^24.7.2",
-		"@types/supertest": "^6.0.3",
-		"@vitest/coverage-v8": "^4.0.10",
-		"eslint": "^9.37.0",
-		"supertest": "^7.1.4",
-		"tsx": "^4.20.6",
-		"typescript": "^5.9.3",
-		"typescript-eslint": "8.46.1",
-		"vitest": "^4.0.10"
+		"@types/node": "^26.6.11",
+		"@types/supertest": "^7.2.1",
+		"@vitest/coverage-v8": "^5.1.2",
+		"eslint": "^10.16.0",
+		"supertest": "^7.3.2",
+		"tsx": "^4.23.15",
+		"typescript": "^7.0.2",
+		"typescript-eslint": "8.74.0",
+		"vitest": "^5.1.2"
 	},
 	"license": "MIT"
 }
